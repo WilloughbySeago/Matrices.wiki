@@ -152,4 +152,14 @@ This function creates a matrix of the given dimensions and populates it with the
 
 `vec`: `Vector`
 
-This function will take an n-dimensional vector and retur it as a 1 x n matrix.
+This function will take an n-dimensional vector and return it as a 1 x n matrix.
+
+* `rotate(angle, axis=`z`, dim=3)`
+
+`angle`: `float` - the angle to rotate by (positive is anticlockwise, negative is clockwise)
+
+`axis`: `x`, `y` or `z` - the axis to rotate around
+
+`dim`: `2` or `3`
+
+This function returns a `dim` x `dim` rotation matrix for rotation by `angle` around the `axis`-axis.
