@@ -114,7 +114,7 @@ This function takes a 1 x n or an n x 1 matrix and returns an n-dimensional [Vec
 
 * `mat_is_equal(other)`
 
-`other`: Any
+`other`: `Any`
 
 This will return `True` if other is equal to the matrix this is called on.
 
