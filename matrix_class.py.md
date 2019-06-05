@@ -117,3 +117,39 @@ This function takes a 1 x n or an n x 1 matrix and returns an n-dimensional [Vec
 `other`: Any
 
 This will return `True` if other is equal to the matrix this is called on.
+
+***
+
+### Functions
+
+* `identity(dimension)`
+
+`dimension`: `int`
+
+This function creates a dimension x dimension identity matrix.
+
+* `from_range(rows, cols, start=0)`
+
+`rows`: `int`
+
+`cols`: `int`
+
+`start`: `int` - 0 is the default
+
+This function creates a rows x cols matrix filled with numbers `start`, `start + 1`, `start + 2` etc.
+
+* `from_list(components, rows, cols)`
+
+`components`: `list`
+
+`rows`: `int`
+
+`cols`: `int`
+
+This function creates a matrix of the given dimensions and populates it with the elements in components. `rows * cols` must be the same as `len(components)`.
+
+* `from_vec(vec)`
+
+`vec`: `Vector`
+
+This function will take an n-dimensional vector and retur it as a 1 x n matrix.
