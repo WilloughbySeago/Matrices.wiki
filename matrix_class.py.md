@@ -116,8 +116,7 @@ This function takes a 1 x n or an n x 1 matrix and returns an n-dimensional [Vec
 
 `other`: `Any`
 
-This will return `True` if other is equal to the matrix this is called on.
-
+returns `True` if `other` is equal to `self` and `False` otherwise.
 ***
 
 ### Functions
