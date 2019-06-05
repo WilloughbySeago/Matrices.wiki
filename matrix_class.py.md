@@ -24,11 +24,13 @@ This function is called by the `__init__()` function of the matrix class. Its pu
 
 This function will print the information that the matrix contains so a matrix with `mat = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]` will be printed as:
 
+```
 [1 2 3]
 
 [4 5 6]
 
 [7 8 9]
+```
 
 This function attempts to account for column width by making all columns as large as the widest column.
 
