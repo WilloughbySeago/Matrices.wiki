@@ -4,7 +4,7 @@ This contains the class "Matrix" and several functions relating to it. These are
 
 ***
 ### Classes
-`Matrix(rows, cols, mat=[])`
+* `Matrix(rows, cols, mat=[])`
 
 `rows`: `int` - the number of rows the matrix will have. This is overwritten by the number of rows that `mat` has if `mat` is given.
 
